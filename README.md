@@ -48,7 +48,3 @@ My name is Isabella, I'm 21 years old and I live in Brazil. I'm currently studyi
 </p>
 
 <br><br><br><br><br><br>
-
-<p align="center">
-  Learning, experimenting and understanding how things work ✨
-</p>
